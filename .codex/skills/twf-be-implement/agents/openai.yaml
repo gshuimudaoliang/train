@@ -1,0 +1,4 @@
+interface:
+  display_name: "TeamWorkFlow BE Implement"
+  short_description: "Implement locked TeamWorkFlow backend."
+  default_prompt: "Use $twf-be-implement to implement locked backend APIs, services, repositories, and SQL for one TeamWorkFlow module."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "TeamWorkFlow FE Implement"
+  short_description: "Implement frozen TeamWorkFlow frontend."
+  default_prompt: "Use $twf-fe-implement to implement frozen frontend pages, routes, components, and API calls for one TeamWorkFlow module."

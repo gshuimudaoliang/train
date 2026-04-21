@@ -1,0 +1,127 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram id="jORyj31Z6wTN1KBASlyC" name="第 1 页">
+    <mxGraphModel dx="1012" dy="595" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;fontStyle=1;" value="网络管理系统" vertex="1">
+          <mxGeometry height="50" width="160" x="320" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1;startSize=25;" value="总览大屏" vertex="1">
+          <mxGeometry height="200" width="130" x="40" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=10;" value="关键指标卡片" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=10;" value="实时流量趋势" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=10;" value="授权使用情况" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=10;" value="最新告警列表" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=10;" value="Top5高负载设备" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;startSize=25;" value="设备管理" vertex="1">
+          <mxGeometry height="200" width="130" x="190" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="10" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;" value="设备列表查看" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="10" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;" value="设备搜索功能" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="10" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;" value="设备筛选功能" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="10" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;" value="设备详情查看" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="10" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;" value="设备操作功能" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;fontStyle=1;startSize=25;" value="告警中心" vertex="1">
+          <mxGeometry height="200" width="130" x="340" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="16" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=10;" value="告警统计查看" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="16" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=10;" value="告警列表查看" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="19" parent="16" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=10;" value="告警搜索功能" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="16" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=10;" value="告警筛选功能" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="21" parent="16" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=10;" value="告警确认操作" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;fontStyle=1;startSize=25;" value="授权管理" vertex="1">
+          <mxGeometry height="200" width="130" x="490" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="23" parent="22" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=10;" value="授权总览" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="24" parent="22" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=10;" value="授权详情查看" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="25" parent="22" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=10;" value="授权分配操作" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="26" parent="22" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=10;" value="授权释放操作" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="27" parent="22" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=10;" value="授权配置操作" vertex="1">
+          <mxGeometry height="25" width="110" x="10" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="28" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;fontStyle=1;startSize=25;" value="网络拓扑" vertex="1">
+          <mxGeometry height="200" width="130" x="640" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="29" parent="28" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=10;" value="拓扑图查看" vertex="1">
+          <mxGeometry height="50" width="110" x="10" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="30" parent="28" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=10;" value="节点状态识别" vertex="1">
+          <mxGeometry height="50" width="110" x="10" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="31" parent="28" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=10;" value="节点详情查看" vertex="1">
+          <mxGeometry height="40" width="110" x="10" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="32" edge="1" parent="1" source="3" style="endArrow=classic;html=1;rounded=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#6c8ebf;" target="4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="360" y="120" as="sourcePoint" />
+            <mxPoint x="105" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="33" edge="1" parent="1" source="3" style="endArrow=classic;html=1;rounded=0;exitX=0.375;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#82b366;" target="10" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="120" as="sourcePoint" />
+            <mxPoint x="255" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="34" edge="1" parent="1" source="3" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#d79b00;" target="16" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="120" as="sourcePoint" />
+            <mxPoint x="405" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="35" edge="1" parent="1" source="3" style="endArrow=classic;html=1;rounded=0;exitX=0.625;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#9673a6;" target="22" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="420" y="120" as="sourcePoint" />
+            <mxPoint x="555" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="36" edge="1" parent="1" source="3" style="endArrow=classic;html=1;rounded=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#b85450;" target="28" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="120" as="sourcePoint" />
+            <mxPoint x="705" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

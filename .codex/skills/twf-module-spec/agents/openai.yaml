@@ -1,0 +1,4 @@
+interface:
+  display_name: "TeamWorkFlow Module Spec"
+  short_description: "Drive one module specification stage."
+  default_prompt: "Use $twf-module-spec to run one TeamWorkFlow module stage such as /spec, /prototype, /contract, /design, or /plan for a single module."

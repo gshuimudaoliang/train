@@ -1,0 +1,4 @@
+interface:
+  display_name: "TeamWorkFlow QA Review"
+  short_description: "Verify testing, review, and closure."
+  default_prompt: "Use $twf-qa-review to verify testing, review readiness, and delivery closure for one TeamWorkFlow module."

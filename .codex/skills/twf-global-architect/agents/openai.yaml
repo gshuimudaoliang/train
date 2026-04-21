@@ -1,0 +1,4 @@
+interface:
+  display_name: "TeamWorkFlow Global Architect"
+  short_description: "Drive one global TeamWorkFlow stage."
+  default_prompt: "Use $twf-global-architect to run one TeamWorkFlow global stage such as /analyze, /decompose, /prototype global, or /data-contract global."

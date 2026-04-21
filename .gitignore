@@ -1,0 +1,44 @@
+# OS files
+Thumbs.db
+.DS_Store
+
+# Editor settings
+.idea/
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node dependencies and coverage
+node_modules/
+coverage/
+
+# Java and generic build outputs
+target/
+build/
+dist/
+out/
+bin/
+*.class
+*.jar
+*.war
+
+# Temporary files
+*.tmp
+*.temp
+*.swp

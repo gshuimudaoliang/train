@@ -1,0 +1,115 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram id="blank" name="Page-1">
+    <mxGraphModel dx="1012" dy="595" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="172" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;fontStyle=1;startSize=25;fontColor=#333333;" value="客户端" vertex="1">
+          <mxGeometry height="100" width="180" x="220" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="173" parent="172" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" value="Web浏览器&#xa;Chrome/Firefox/Edge" vertex="1">
+          <mxGeometry height="50" width="140" x="20" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="174" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;fontStyle=1;startSize=25;" value="负载均衡层" vertex="1">
+          <mxGeometry height="100" width="240" x="460" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="175" parent="174" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;fontStyle=1;" value="Nginx&#xa;反向代理 + 负载均衡 + SSL" vertex="1">
+          <mxGeometry height="50" width="200" x="20" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="176" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1;startSize=25;" value="前端服务器" vertex="1">
+          <mxGeometry height="110" width="180" x="220" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="177" parent="176" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" value="Vue 静态资源&#xa;HTML/CSS/JS&#xa;Nginx托管" vertex="1">
+          <mxGeometry height="60" width="140" x="20" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="178" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;startSize=25;" value="后端服务器" vertex="1">
+          <mxGeometry height="110" width="240" x="460" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="179" parent="178" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;fontStyle=1;" value="Spring Boot 应用&#xa;内嵌Tomcat + REST API&#xa;JDK 17 Runtime" vertex="1">
+          <mxGeometry height="60" width="200" x="20" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="180" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;fontStyle=1;startSize=25;" value="数据库服务器" vertex="1">
+          <mxGeometry height="230" width="180" x="760" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="181" parent="180" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;fontStyle=1;" value="MySQL 8.0&#xa;主数据库" vertex="1">
+          <mxGeometry height="55" width="100" x="40" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="182" parent="180" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;fontStyle=1;" value="Redis&#xa;缓存/会话" vertex="1">
+          <mxGeometry height="55" width="100" x="40" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="183" parent="180" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;fontStyle=1;" value="文件存储" vertex="1">
+          <mxGeometry height="50" width="100" x="40" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="184" edge="1" parent="1" source="172" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeWidth=2;strokeColor=#0066CC;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="174" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="270" as="sourcePoint" />
+            <mxPoint x="460" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="185" connectable="0" parent="184" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=9;fontStyle=1;" value="HTTPS" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="186" edge="1" parent="1" source="174" style="endArrow=classic;html=1;rounded=0;strokeWidth=2;strokeColor=#0066CC;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="176" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="330" as="sourcePoint" />
+            <mxPoint x="310" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="187" edge="1" parent="1" source="174" style="endArrow=classic;html=1;rounded=0;strokeWidth=2;strokeColor=#0066CC;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="178" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="640" y="330" as="sourcePoint" />
+            <mxPoint x="580" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="188" edge="1" parent="1" source="178" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeWidth=2;strokeColor=#0066CC;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="710" y="395" as="sourcePoint" />
+            <mxPoint x="760" y="395" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="189" connectable="0" parent="188" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=9;fontStyle=1;" value="JDBC" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="190" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;fontStyle=1;startSize=25;" value="网络设备" vertex="1">
+          <mxGeometry height="80" width="720" x="220" y="487" as="geometry" />
+        </mxCell>
+        <mxCell id="199" connectable="0" parent="190" style="group" value="" vertex="1">
+          <mxGeometry height="35" width="685" x="15" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="191" parent="199" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" value="服务器" vertex="1">
+          <mxGeometry height="35" width="104.76470588235294" as="geometry" />
+        </mxCell>
+        <mxCell id="192" parent="199" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" value="路由器" vertex="1">
+          <mxGeometry height="35" width="104.76470588235294" x="120.88235294117648" as="geometry" />
+        </mxCell>
+        <mxCell id="193" parent="199" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" value="交换机" vertex="1">
+          <mxGeometry height="35" width="104.76470588235294" x="241.76470588235296" as="geometry" />
+        </mxCell>
+        <mxCell id="194" parent="199" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" value="防火墙" vertex="1">
+          <mxGeometry height="35" width="104.76470588235294" x="362.64705882352945" as="geometry" />
+        </mxCell>
+        <mxCell id="195" parent="199" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" value="AP" vertex="1">
+          <mxGeometry height="35" width="80.58823529411765" x="483.5294117647059" as="geometry" />
+        </mxCell>
+        <mxCell id="196" parent="199" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" value="虚拟化" vertex="1">
+          <mxGeometry height="35" width="104.76470588235294" x="580.2352941176471" as="geometry" />
+        </mxCell>
+        <mxCell id="197" edge="1" parent="1" source="178" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeWidth=2;strokeColor=#9673a6;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="190" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="580" y="460" as="sourcePoint" />
+            <mxPoint x="460" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="198" connectable="0" parent="197" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=9;fontStyle=1;" value="SNMP/SSH" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

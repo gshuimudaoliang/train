@@ -1,0 +1,4 @@
+interface:
+  display_name: "TeamWorkFlow Session Guard"
+  short_description: "Guard role, module, and stage entry."
+  default_prompt: "Use $twf-session-guard to validate the role, module, stage, and required docs before starting TeamWorkFlow work."
